@@ -5,6 +5,6 @@ One narrative connects Campaign, Multiplayer, and Special Ops. Cross play brings
 
 # Play Modes
 
-* [Campaign](https://www.google.com "Campaign")
+* [Campaign](Campaign "Campaign")
 * [Multiplayer](https://www.google.com "Multiplayer")
 * [Special Ops](https://www.google.com "Special Ops")
