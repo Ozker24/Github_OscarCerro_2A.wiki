@@ -1,6 +1,6 @@
 # Sinopsis
-Únete a las fuerzas especiales y a los combatientes por la libertad para recuperar armas químicas robadas. Las operaciones encubiertas te llevarán por toda Europa y Oriente Medio para detener una guerra global a gran escala.
-El mundo entero espera que cumplas con tu deber.
+Join special forces and freedom fighters to recover stolen chemical weapons. Undercover operations will take you throughout Europe and the Middle East to stop a large-scale global war.
+The whole world expects you to do your duty.
 
 # Personajes
 * Jhon Price
