@@ -13,5 +13,5 @@ The whole world expects you to do your duty.
 * SAS
 * Al Quatala
 * CIA
-* Milicia Urzikistani
-* Fuerzas de Barkov
+* Urzikistani Militia
+* Barkov Force
