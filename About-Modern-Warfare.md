@@ -7,4 +7,4 @@ One narrative connects Campaign, Multiplayer, and Special Ops. Cross play brings
 
 * [Campaign](Campaign "Open on this Wiki")
 * [Multiplayer](Multiplayer "Open on this Wiki")
-* [Special Ops](Special Ops "Open on this Wiki")
+* [Special Ops](SpecialOps "Open on this Wiki")
