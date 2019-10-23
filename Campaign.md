@@ -9,7 +9,7 @@ El mundo entero espera que cumplas con tu deber.
 * The Wolf
 * Kyle Garrik
 
-#Bandos
+# Bandos
 * SAS
 * Al Quatala
 * CIA
